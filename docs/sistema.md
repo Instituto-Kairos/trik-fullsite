@@ -355,27 +355,27 @@ vo, algo para contribuir e uma missão a cumprir. Perder essa função, para voc
 
 | Nível | Requisitos | Recompensa |
 | :--:  | :--        | :--        | 
-| 01    | ✦ EM MANUNTENÇÃO | |
-| 02    | ✦ EM MANUNTENÇÃO | ✦ Você escolhe uma Aptidão Natural, uma Aptidão Adquirida e uma Preferência. |
-| 03    | ✦ EM MANUNTENÇÃO | ✦ Você escolhe uma Aptidão Natural, uma Aptidão Adquirida e uma Preferência. |
-| 04    | ✦ EM MANUNTENÇÃO | ✦ Você escolhe uma área de interesse; |
-| 05    | ✦ EM MANUNTENÇÃO | ✦ Aulas Comuns Desbloqueadas </br> ✦ Você escolhe um objetivo;|
-| 06    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
-| 07    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
-| 08    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Desbloqueio de Conduta; |
-| 09    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta <br> ✦ Um Ponto de Aprimoramento de Principio; |
-| 10    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; <br> ✦ Aulas Comuns Desbloqueadas ✦ Aulas Avançadas Desbloqueadas;  |
-| 11    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta |
-| 12    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; | 
-| 13    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; | 
-| 14    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Desbloqueio de Príncipio; | 
-| 15    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; <br> ✦ Estudos Avançados Desbloqueadas; | 
-| 16    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; | 
-| 17    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; |
-| 18    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
-| 19    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
-| 20    | ✦ EM MANUNTENÇÃO | ✦ Um Ponto de Aprimoramento de Conduta;                                                |
-| 21    | *                | ✦ Um Ponto de Aprimoramento Secreto;                                                  |
+| 01    |  Criar o personagem | |
+| 02    |  1000xp | ✦ Você escolhe uma Aptidão Natural, uma Aptidão Adquirida e uma Preferência. |
+| 03    |  1250xp | ✦ Você escolhe uma Aptidão Natural, uma Aptidão Adquirida e uma Preferência. |
+| 04    |  1500xp | ✦ Você escolhe uma área de interesse; |
+| 05    |  1750xp + nível 1 de maestria em qualquer arma | ✦ Aulas Comuns Desbloqueadas </br> ✦ Você escolhe um objetivo;|
+| 06    |  2000xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
+| 07    |  2500xp + nível 2 de maestria em qualquer arma | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
+| 08    |  3000xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Desbloqueio de Conduta; |
+| 09    |  3500xp + nível 3  de maestria em qualquer arma | ✦ Um Ponto de Aprimoramento de Conduta <br> ✦ Um Ponto de Aprimoramento de Principio; |
+| 10    |  4000xp + nível 3 de maestria em ambas as armas | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; <br> ✦ Aulas Comuns Desbloqueadas ✦ Aulas Avançadas Desbloqueadas;  |
+| 11    |  4750xp | ✦ Um Ponto de Aprimoramento de Conduta |
+| 12    |  5500xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; | 
+| 13    |  6250xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; | 
+| 14    |  7000xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Desbloqueio de Príncipio; | 
+| 15    |  7750xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; <br> ✦ Estudos Avançados Desbloqueadas; | 
+| 16    |  8500xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; | 
+| 17    |  9250xp | ✦ Um Ponto de Aprimoramento de Conduta; |
+| 18    | 10500xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
+| 19    | 11250xp | ✦ Um Ponto de Aprimoramento de Conduta; <br> ✦ Um Ponto de Aprimoramento de Principio; |
+| 20    | 12000xp | ✦ Um Ponto de Aprimoramento de Conduta;                                                |
+| 21    | *       | ✦ Um Ponto de Aprimoramento Secreto;                                                  |
 </br></br>
 
 ## Nomemclaturas por Trilha
